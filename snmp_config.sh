@@ -1,0 +1,9 @@
+#!/bin/bash
+targ="192.168.10.45"
+com="public"
+int=10
+logfile="snmp_poll.log"
+oidname="1.3.6.1.2.1.1.5.0"
+oiduptime="1.3.6.1.2.1.1.3.0"
+oiddesc="1.3.6.1.2.1.1.1.0"
+oidloc="1.3.6.1.2.1.1.6.0"
